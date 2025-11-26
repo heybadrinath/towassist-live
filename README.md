@@ -68,7 +68,7 @@ A voice-activated towing dispatch AI agent built with React 19 + TypeScript. Fea
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/towassist-live.git
+git clone https://github.com/heybadrinath/towassist-live.git
 cd towassist-live
 ```
 
